@@ -1,7 +1,5 @@
-# Deepfake-Face-Detection
-Deepfake face detection pipeline using EfficientNet-B3 fine-tuning on FaceForensics++ dataset, achieving 93.95% validation accuracy with MTCNN localization, PyTorch training, augmentation, and balancing.
-
 # DeepFake Detection using transfer Learning
+Group G40 - COMP1827
 
 # 1. Project Overview
 My project implements binary deepfake detection system using "EfficientNet-B3" with end-to end fine-tuning on the FaceForensics++ Dataset (c23 compression level). A complete pipeline was built from raw videos -> frame extraction -> face cropping with MTCNN -> Real and Fake  class-balanced dataset (Because the raw crops were very imbalanced) -> Training with strong augumentation and hyper-parameter tuning. After trying different learning rates, batch sizes and augumentation settings then after, I reached 93.95% validation accuracy.
@@ -54,6 +52,7 @@ https://www.kaggle.com/datasets/hungle3401/faceforensics
    |-best_effnet.pth                # Best model weights
    |-result_effnet.png              # Confusion matrix
    |-effnet_training_curves.png     # Loss & accuracy curves
+
 
 
 # 5. How to Run EfficientNet-B3 
